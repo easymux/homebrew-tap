@@ -1,9 +1,9 @@
 cask "easymux" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.40"
-  sha256 arm:   "09ab12ec0167a4d9ab82b899c605da6369dd0d5b997e9ba000fa97388d5c6349",
-         intel: "23238e6ab084b96c6f4d3a400498ebfd7707732eacb57632c09e6c337f1e7279"
+  version "0.1.41"
+  sha256 arm:   "a1c2971e86c565c6ca112f888eed9b8ee407c95f4cb52aa422d2daa30bdd322b",
+         intel: "0664afb9573c3b5afb5f2747b254708ce0308d10f94e43993754c510e440c4ed"
 
   url "https://github.com/easymux/homebrew-tap/releases/download/v#{version}/emux-#{version}-#{arch}.zip"
   name "emux"
