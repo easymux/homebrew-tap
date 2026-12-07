@@ -1,18 +1,18 @@
 class Emux < Formula
   desc "Command line for emux: open a repo in the app"
   homepage "https://github.com/easymux/homebrew-tap"
-  version "0.1.47"
+  version "0.1.48"
   license :cannot_represent
 
   depends_on :linux
 
   on_arm do
-    url "https://github.com/easymux/homebrew-tap/releases/download/v0.1.47/emux-linux-arm64"
-    sha256 "8324f7fc8657ab3199e5762d1508e8a1d67820b4186c18da61ebdfe316c9ce22"
+    url "https://github.com/easymux/homebrew-tap/releases/download/v0.1.48/emux-linux-arm64"
+    sha256 "674079783cdce65823f145261e62eee942a8539bc1e01acda698f06b3f49f5b6"
   end
   on_intel do
-    url "https://github.com/easymux/homebrew-tap/releases/download/v0.1.47/emux-linux-x86_64"
-    sha256 "32bc162d036919a7e5c150a9dfce16b86d676c2216cfd8e7aa0ce7f4dcac4d04"
+    url "https://github.com/easymux/homebrew-tap/releases/download/v0.1.48/emux-linux-x86_64"
+    sha256 "05be468756cd1bbde0d77ef20a288732c434cf2d5a27402de55f83cc451f277a"
   end
 
   def install
